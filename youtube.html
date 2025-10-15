@@ -1,0 +1,251 @@
+<!-- file in another file ==folder_name/file_name  -->
+<!-- display: block; means takes up entire line or step by step-->
+<!-- grid=it will perfectly alline with the box without using block -->
+<!-- div=division or a single box or
+  block element= take up the entier line in the container -->
+<!DOCTYPE html>
+<html>
+  <head>
+        <title>YouTube.com</title>
+        <!-- for letters -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="style/general.css">
+        <link rel="stylesheet" href="style/header.css">
+        <link rel="stylesheet" href="style/video.css">
+        <link rel="stylesheet" href="style/sidebar.css">
+        <link rel="stylesheet" href="login_yt.html">
+  </head>
+  <body>
+    <!-- header part -->
+    <div class="header">
+
+      <div class="left-header">
+        <img class="hamburger-menu" src="icons/hamburger-menu.svg" >
+        <img class="youtube-logo" src="icons/youtube-logo.svg" >
+      </div>
+
+      <div class="center-header">
+        <input class="search-bar" type="text" placeholder="Search">
+
+        <button class="search-button"> 
+          <img class="search-icon" src="icons/search.svg"> 
+         <div class="tooltip"> Search </div>
+        </button>
+
+        <button class="voice-search-button"> 
+          <img class="voice-search-icon" src="icons/voice-search-icon.svg">
+          <div class="tooltip"> Search with your voice </div> 
+        </button>
+      </div>
+
+      <div class="right-header">
+
+        <div class="upload-icon-container">
+          <img class="upload-icon" src="icons/upload.svg"> 
+          <div class="tooltip">Create</div>
+        </div>
+
+        <div class="youtube-apps-icon-container">
+          <img class="youtube-apps-icon" src="icons/youtube-apps.svg">
+          <div class="tooltip">Youtube Apps</div>
+        </div>
+        
+        <div class="notifications-icon-container">
+          <img class="notifications-icon" src="icons/notifications.svg">
+          <div class="tooltip">Notifications</div>
+        </div>
+        
+        <div class="channels-icon-container">
+          <img class="channels-icon" src="icons/unnamed.gif">
+          <div class="tooltip">Profile</div>
+        </div>
+        
+      </div>
+    </div>
+
+    <div class="sidebar">
+      <div class="sidebar-button"> <img class="sidebar-button-style" src="icons/home.svg">Home</div>
+      <div class="sidebar-button"> <img class="sidebar-button-style" src="icons/explore.svg">Explore</div>
+      <div class="sidebar-button"> <img class="sidebar-button-style" src="icons/subscriptions.svg">Subscription</div>
+      <div class="sidebar-button"> <img class="sidebar-button-style" src="icons/originals.svg">Original</div>
+      <div class="sidebar-button"> <img class="sidebar-button-style" src="icons/youtube-music.svg">Youtube Music</div>
+      <div class="sidebar-button"> <img class="sidebar-button-style" src="icons/library.svg">Library</div>
+    </div>
+
+    <div class="video-grid">
+      <!-- division 1 -->
+      <div class="video-preview">
+    
+        <div class="thumbnail-row">
+          <img class="thumbnail" src="thumbnail/thumbnail-1.webp">
+          <div class="video-time"> 14:20</div> 
+        </div>
+            
+        <div class="video-info-grid">
+            <div class="channels">
+              <img class="profile-pic" src="channel/channel-1.jpeg" >
+            </div>
+    
+            <div class="video-info">
+              <p class="video-title">Talking Tech and AI with Google CEO Sundar Pichai!</p>
+              <p class="video-author">Marques Brownlee </p>
+              <p class="video-stats">3.4M views &#183; 6 months ago</p>
+            </div>
+        </div>
+            
+      </div>
+      
+     <!-- division 2 -->
+     <div class="video-preview">
+    
+      <div class="thumbnail-row">
+          <img class="thumbnail" src="thumbnail/thumbnail-2.webp">
+          <div class="video-time">8:22</div>
+      </div>
+          
+      <div class="video-info-grid">
+          <div class="channels">
+            <img class="profile-pic" src="channel/channel-2.jpeg" >
+          </div>
+
+          <div class="video-info">
+            <p class="video-title">Try Not To Laugh Challenge #9</p>
+            <p class="video-author">Markiplier </p>
+            <p class="video-stats">19M views &#183; 4 years ago</p>
+          </div>
+      </div>
+     </div>
+     <!-- division 3 -->
+     <div class="video-preview">
+    
+      <div class="thumbnail-row">
+          <img class="thumbnail" src="thumbnail/thumbnail-3.webp">
+          <div class="video-time">9:13</div>
+      </div>
+          
+      <div class="video-info-grid">
+          <div class="channels">
+            <img class="profile-pic" src="channel/channel-3.jpeg" >
+          </div>
+
+          <div class="video-info">
+            <p class="video-title">Talking Tech and AI with Google CEO Sundar Pichai!</p>
+            <p class="video-author">Marques Brownlee </p>
+            <p class="video-stats">3.4M views &#183; 6 months ago</p>
+          </div>
+      </div>
+          
+     </div>
+    
+     <!-- division 4 -->
+     <div class="video-preview">
+
+      <div class="thumbnail-row">
+          <img class="thumbnail" src="thumbnail/thumbnail-4.webp">
+          <div class="video-time">22:09</div>
+      </div>
+          
+      <div class="video-info-grid">
+          <div class="channels">
+            <img class="profile-pic" src="channel/channel-4.jpeg" >
+          </div>
+
+          <div class="video-info">
+            <p class="video-title">Try Not To Laugh Challenge #9</p>
+            <p class="video-author">Markiplier </p>
+            <p class="video-stats">19M views &#183; 4 years ago</p>
+          </div>
+      </div>
+     </div>
+     <!-- division 5 -->
+     <div class="video-preview">
+    
+      <div class="thumbnail-row">
+          <img class="thumbnail" src="thumbnail/thumbnail-5.webp">
+          <div class="video-time">11:17</div>
+      </div>
+          
+      <div class="video-info-grid">
+          <div class="channels">
+            <img class="profile-pic" src="channel/channel-5.jpeg" >
+          </div>
+
+          <div class="video-info">
+            <p class="video-title">Talking Tech and AI with Google CEO Sundar Pichai!</p>
+            <p class="video-author">Marques Brownlee </p>
+            <p class="video-stats">3.4M views &#183; 6 months ago</p>
+          </div>
+      </div>
+          
+      </div>
+    
+     <!-- division 6 -->
+     <div class="video-preview">
+
+      <div class="thumbnail-row">
+          <img class="thumbnail" src="thumbnail/thumbnail-6.webp">
+          <div class="video-time">19:59</div>
+      </div>
+          
+      <div class="video-info-grid">
+          <div class="channels">
+            <img class="profile-pic" src="channel/channel-6.jpeg" >
+          </div>
+
+          <div class="video-info">
+            <p class="video-title">Try Not To Laugh Challenge #9</p>
+            <p class="video-author">Markiplier </p>
+            <p class="video-stats">19M views &#183; 4 years ago</p>
+          </div>
+      </div>
+     </div>
+           <!-- division 7 -->
+     <div class="video-preview">
+
+      <div class="thumbnail-row">
+          <img class="thumbnail" src="thumbnail/thumbnail-7.webp">
+          <div class="video-time">13:17</div>
+      </div>
+          
+      <div class="video-info-grid">
+          <div class="channels">
+            <img class="profile-pic" src="channel/channel-7.jpeg" >
+          </div>
+
+          <div class="video-info">
+            <p class="video-title">The SECRET to Super Human STRENGTH</p>
+            <p class="video-author">ThenX </p>
+            <p class="video-stats">20M views &#183; 3 years ago</p>
+          </div>
+      </div>
+     </div>
+     <!-- division 8 -->
+     <div class="video-preview">
+    
+      <div class="thumbnail-row">
+          <img class="thumbnail" src="thumbnail/thumbnail-8.webp">
+          <div class="video-time">11:17</div>
+      </div>
+          
+      <div class="video-info-grid">
+          <div class="channels">
+            <img class="profile-pic" src="channel/channel-8.jpeg" >
+          </div>
+
+          <div class="video-info">
+            <p class="video-title">Inside The World's Biggest Passenger Plane</p>
+            <p class="video-author">Tech Vision </p>
+            <p class="video-stats">3.7M views &#183; 10 months ago</p>
+          </div>
+      </div>
+          
+      </div>
+     </div>
+    </div>
+    
+
+</body>
+</html>

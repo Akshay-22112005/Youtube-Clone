@@ -1,0 +1,32 @@
+.sidebar{
+  position: fixed;
+  background-color: white;
+  left: 0px;
+  top: 60px;
+  bottom: 0px;
+  width: 72px;
+  padding-top: 4px;
+  z-index: 200;
+  border-color: rgb(249, 249, 249);
+  border-right-width: 1px;
+  border-right-style: solid;
+}
+
+.sidebar-button{
+  height: 75px;
+  font-size: 9px;
+  margin-bottom: 1px;
+  font-family: Roboto,Arial;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  cursor: pointer;
+}
+.sidebar-button:hover{
+  background-color: lightgray;
+}
+.sidebar-button-style{
+  height: 32px;
+  margin-bottom: 4px;
+}
